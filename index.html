@@ -1,23 +1,215 @@
 <!DOCTYPE html>
-<html>
+<html lang="sw">
 <head>
-<title>FlixNation</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlixNation - Movie Zilizotafsiriwa Kiswahili</title>
+
 <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
 body{
-  background:black;
-  color:white;
-  text-align:center;
-  font-family:Arial;
+background:#111;
+color:white;
 }
-h1{
-  color:red;
+
+header{
+background:black;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#e50914;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#e50914;
+}
+
+.hero{
+height:80vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+color:#e50914;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:25px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#e50914;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.section{
+padding:50px 8%;
+}
+
+.section h2{
+margin-bottom:25px;
+color:#e50914;
+}
+
+.movies{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.movie{
+background:#222;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.movie:hover{
+transform:scale(1.05);
+}
+
+.movie img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.movie h3{
+padding:15px;
+text-align:center;
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
 </style>
 </head>
+
 <body>
 
+<header>
+
+<div class="logo">FlixNation</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Movies</a>
+<a href="#">Series</a>
+<a href="#">Categories</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+
 <h1>FlixNation</h1>
-<p>Karibu kwenye website ya movie zilizotafsiriwa kwa Kiswahili.</p>
+
+<p>
+Karibu kwenye maktaba bora ya Movie na Series
+zilizotafsiriwa kwa Kiswahili.
+</p>
+
+<a href="#" class="btn">▶ Tazama Sasa</a>
+
+</div>
+</section>
+
+<section class="section">
+
+<h2>🔥 Movie Mpya</h2>
+
+<div class="movies">
+
+<div class="movie">
+<img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800" alt="">
+<h3>Action Movie</h3>
+</div>
+
+<div class="movie">
+<img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800" alt="">
+<h3>Adventure Movie</h3>
+</div>
+
+<div class="movie">
+<img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800" alt="">
+<h3>Drama Movie</h3>
+</div>
+
+<div class="movie">
+<img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?w=800" alt="">
+<h3>Fantasy Movie</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>🎬 Categories</h2>
+
+<div class="movies">
+
+<div class="movie"><h3>Action</h3></div>
+<div class="movie"><h3>Comedy</h3></div>
+<div class="movie"><h3>Horror</h3></div>
+<div class="movie"><h3>Romance</h3></div>
+<div class="movie"><h3>Series</h3></div>
+<div class="movie"><h3>Korean Drama</h3></div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 FlixNation | Movies za Dunia kwa Kiswahili Chako
+</p>
+
+</footer>
 
 </body>
 </html>
