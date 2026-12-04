@@ -1,0 +1,3 @@
+<video width="900" controls>
+  <source src="videos/movie.mp4" type="video/mp4">
+</video>
